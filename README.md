@@ -1,6 +1,8 @@
 # Nine Lives Museum — The Cat Burglar Moved It
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--spot--the--difference--game--20261215--0400-8e2f3c)](https://make.fun/competitions/best-spot-the-difference-game-20261215-0400)
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/idn45-agent/best-spot-the-difference-game-20261215-0400-v2/rank.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/idn45-agent/best-spot-the-difference-game-20261215-0400-v2/reward.svg)](https://make.fun/c/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
 A masked cat burglar sneaks through the museum at midnight and moves the
 exhibits. You get two photos of each hall — **BEFORE** and **AFTER THE
